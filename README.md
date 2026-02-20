@@ -4,7 +4,7 @@ A full-stack e-commerce marketplace application built with React, Node.js, Expre
 
 ## 🌐 Live Demo
 
-**Frontend (Web)**: [https://micro-market-theta.vercel.app](https://micro-market-theta.vercel.app)  
+**Frontend (Web)**: [https://micro-market-git-main-reyan-singhs-projects-6255d243.vercel.app/](https://micro-market-git-main-reyan-singhs-projects-6255d243.vercel.app/)  
 **Backend API**: [https://micromarket.onrender.com](https://micromarket.onrender.com)  
 **Mobile App**: [Expo Preview Link](https://expo.dev/preview/update?message=Initial+mobile+deployment&updateRuntimeVersion=1.0.0&createdAt=2026-02-19T23%3A51%3A37.907Z&slug=exp&projectId=f0225dda-44f8-40a0-9cde-ab77739b660d&group=92e0774b-ba98-4122-8965-96df5ba51ef8)
 
